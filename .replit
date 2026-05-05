@@ -1,0 +1,6 @@
+run = "npm run setup && npm start"
+modules = ["nodejs-20"]
+
+[[ports]]
+localPort = 3001
+externalPort = 80
